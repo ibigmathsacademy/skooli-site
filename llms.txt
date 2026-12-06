@@ -1,0 +1,10 @@
+# Skooli
+> Online maths tutoring for IB (AA/AI, SL/HL), IGCSE, GCSE, AS and A Level students. One-to-one and small-group classes, past-paper practice, exam preparation, free demo class.
+
+- [IB Maths SL](https://skooli.in/ib-maths-sl-tutoring/)
+- [IB Maths HL](https://skooli.in/ib-maths-hl-tutoring/)
+- [IGCSE Maths](https://skooli.in/igcse-maths-tutoring/)
+- [GCSE Maths](https://skooli.in/gcse-maths-tutoring/)
+- [A Level Maths](https://skooli.in/a-level-maths-tutoring/)
+- [Book a free demo](https://skooli.in/book-free-demo/)
+- Contact: hello@skooli.in, WhatsApp +91 90044 84333
